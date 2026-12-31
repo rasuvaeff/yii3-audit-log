@@ -66,8 +66,8 @@ final class ConfigWiringTest
     private function definitions(): array
     {
         // config/di.php reads $params from the enclosing scope
-        $params = require dirname(__DIR__) . '/config/params.php';
+        $params = require __DIR__ . '/../config/params.php';
 
-        return require dirname(__DIR__) . '/config/di.php';
+        return require __DIR__ . '/../config/di.php';
     }
 }
